@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">InterPlace</string>
+    <string name="title_activity_main">InterPlace</string>
+    <string name="package_name">com.interplace.app</string>
+    <string name="custom_url_scheme">com.interplace.app</string>
+</resources>

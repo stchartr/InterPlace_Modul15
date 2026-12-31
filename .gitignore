@@ -1,0 +1,15 @@
+
+node_modules/
+dist/
+
+# File konfigurasi lokal Android
+android/local.properties
+
+# Hasil build sementara
+android/.gradle/
+android/build/
+android/app/build/
+
+# File sementara
+*.tsbuildinfo
+.DS_Store
